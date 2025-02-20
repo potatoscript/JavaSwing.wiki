@@ -31,7 +31,7 @@
 
 
 
-# Java Swing Cheat Sheets List:
+
 | Title    | Remark  |
 | --------------| -----|
 | [ArrayList](https://github.com/potatoscript/JavaSwing/wiki/ArrayList)|  |
