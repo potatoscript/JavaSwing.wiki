@@ -135,5 +135,3 @@ public class SwingOnEDT {
 🔹 Java Swing is a powerful toolkit for building desktop applications.  
 🔹 Always use `SwingUtilities.invokeLater()` for thread safety.  
 🔹 `JFrame`, `JButton`, and `JLabel` are essential components.  
-
-✅ **Next Steps:** Learn about [[JPanel and Layout Managers](https://github.com/potatoscript/JavaSwing/wiki/JPanel-Layouts)](https://github.com/potatoscript/JavaSwing/wiki/JPanel-Layouts) to organize components effectively.  
